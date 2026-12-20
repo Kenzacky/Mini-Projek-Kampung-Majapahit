@@ -1,0 +1,4 @@
+// Proyek Android pembungkus (WebView) untuk aplikasi web Kampung Majapahit Bejijong. Tanpa Kotlin dan tanpa pustaka tambahan.
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}

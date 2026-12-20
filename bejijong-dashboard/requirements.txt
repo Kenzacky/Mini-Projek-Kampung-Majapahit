@@ -1,0 +1,12 @@
+streamlit>=1.35
+plotly>=5.24
+pandas>=2.0
+numpy
+openpyxl
+xlrd
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+segno>=1.6
+fpdf2>=2.7
+Pillow>=10.0
+tzdata

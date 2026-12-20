@@ -1,0 +1,321 @@
+Tanggal,Kategori_Pengunjung,Saluran_Pemasaran,Asal_Kota,Jumlah_Pengunjung,Harga_Tiket_Per_Orang,Total_Pendapatan,Tingkat_Kepuasan
+2025-11-21,Wisatawan Lokal,Walk-in / Langsung,Malang,6,13000,78000,3.9
+2025-11-23,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,29,11000,319000,3.5
+2025-11-23,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,30,10000,300000,4.1
+2025-11-24,Wisatawan Lokal,Brosur / Event,Mojokerto,3,11000,33000,4.4
+2025-11-24,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,28,10000,280000,3.8
+2025-11-25,Rombongan Edukasi/Sekolah,Instagram,Mojokerto,42,11000,462000,4.6
+2025-11-26,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,26,10000,260000,4.6
+2025-11-28,Rombongan Edukasi/Sekolah,Website Resmi,Mojokerto,36,10000,360000,3.7
+2025-11-29,Wisatawan Mancanegara,Website Resmi,Mancanegara,8,20000,160000,5.0
+2025-11-29,Wisatawan Lokal,TikTok,Jakarta,3,10000,30000,4.0
+2025-12-01,Wisatawan Lokal,Walk-in / Langsung,Surabaya,12,14000,168000,4.4
+2025-12-02,Wisatawan Lokal,Instagram,Sidoarjo,4,15000,60000,3.3
+2025-12-05,Peneliti/Akademisi,Website Resmi,Sidoarjo,7,13000,91000,3.3
+2025-12-06,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,8,15000,120000,4.4
+2025-12-07,Wisatawan Lokal,Brosur / Event,Mojokerto,3,10000,30000,4.6
+2025-12-08,Wisatawan Lokal,Travel Agent,Mojokerto,7,12000,84000,3.2
+2025-12-12,Wisatawan Lokal,Brosur / Event,Surabaya,9,12000,108000,4.5
+2025-12-13,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,30,12000,360000,4.4
+2025-12-13,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,32,12000,384000,5.0
+2025-12-14,Wisatawan Lokal,Instagram,Malang,5,12000,60000,3.8
+2025-12-14,Peneliti/Akademisi,Website Resmi,Yogyakarta,5,16000,80000,3.4
+2025-12-15,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,44,10000,440000,4.4
+2025-12-15,Wisatawan Lokal,TikTok,Surabaya,9,14000,126000,5.0
+2025-12-18,Wisatawan Lokal,Website Resmi,Mojokerto,5,13000,65000,4.3
+2025-12-18,Wisatawan Lokal,Travel Agent,Sidoarjo,10,13000,130000,4.1
+2025-12-19,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,6,10000,60000,3.7
+2025-12-20,Peneliti/Akademisi,Brosur / Event,Mojokerto,12,14000,168000,2.8
+2025-12-20,Wisatawan Lokal,TikTok,Mojokerto,8,14000,112000,4.2
+2025-12-21,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,7,12000,84000,4.2
+2025-12-21,Wisatawan Mancanegara,Brosur / Event,Mancanegara,4,25000,100000,4.2
+2025-12-22,Wisatawan Lokal,Brosur / Event,Yogyakarta,6,14000,84000,4.2
+2025-12-22,Wisatawan Lokal,Travel Agent,Malang,12,10000,120000,4.4
+2025-12-23,Wisatawan Lokal,Travel Agent,Sidoarjo,8,14000,112000,3.9
+2025-12-24,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,42,12000,504000,3.8
+2025-12-24,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,9,15000,135000,3.8
+2025-12-25,Rombongan Edukasi/Sekolah,Travel Agent,Jakarta,37,12000,444000,4.5
+2025-12-27,Peneliti/Akademisi,Travel Agent,Mojokerto,9,15000,135000,4.0
+2025-12-27,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,31,12000,372000,5.0
+2025-12-27,Rombongan Edukasi/Sekolah,Website Resmi,Mojokerto,36,12000,432000,4.6
+2025-12-28,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,8,10000,80000,4.0
+2025-12-28,Wisatawan Lokal,Brosur / Event,Jakarta,12,10000,120000,4.5
+2026-01-06,Wisatawan Lokal,TikTok,Jakarta,2,11000,22000,4.3
+2026-01-06,Wisatawan Lokal,TikTok,Mojokerto,3,13000,39000,3.2
+2026-01-07,Peneliti/Akademisi,Website Resmi,Yogyakarta,4,16000,64000,5.0
+2026-01-10,Wisatawan Lokal,Travel Agent,Malang,9,11000,99000,4.0
+2026-01-10,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,36,10000,360000,4.8
+2026-01-13,Wisatawan Mancanegara,Website Resmi,Mancanegara,2,24000,48000,3.6
+2026-01-13,Wisatawan Mancanegara,Website Resmi,Mancanegara,8,23000,184000,3.9
+2026-01-13,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,29,10000,290000,4.5
+2026-01-13,Wisatawan Lokal,Travel Agent,Mojokerto,11,15000,165000,3.6
+2026-01-16,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,2,10000,20000,5.0
+2026-01-16,Wisatawan Lokal,Website Resmi,Yogyakarta,7,14000,98000,4.5
+2026-01-17,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,40,10000,400000,4.9
+2026-01-18,Rombongan Edukasi/Sekolah,Travel Agent,Malang,50,11000,550000,4.5
+2026-01-18,Wisatawan Lokal,TikTok,Malang,12,15000,180000,4.8
+2026-01-19,Peneliti/Akademisi,Website Resmi,Mojokerto,5,17000,85000,3.8
+2026-01-20,Wisatawan Mancanegara,Instagram,Mancanegara,7,23000,161000,4.3
+2026-01-23,Wisatawan Mancanegara,Website Resmi,Mancanegara,2,21000,42000,4.6
+2026-01-24,Rombongan Edukasi/Sekolah,Brosur / Event,Jakarta,31,10000,310000,4.0
+2026-01-24,Wisatawan Lokal,Walk-in / Langsung,Surabaya,9,13000,117000,4.7
+2026-01-25,Wisatawan Mancanegara,Instagram,Mancanegara,8,25000,200000,4.0
+2026-01-25,Peneliti/Akademisi,Brosur / Event,Malang,9,12000,108000,4.5
+2026-01-25,Wisatawan Lokal,Brosur / Event,Sidoarjo,3,15000,45000,4.5
+2026-01-27,Peneliti/Akademisi,Walk-in / Langsung,Mojokerto,13,13000,169000,4.8
+2026-01-29,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,11,14000,154000,3.5
+2026-01-29,Wisatawan Lokal,Instagram,Surabaya,5,11000,55000,4.7
+2026-02-01,Peneliti/Akademisi,Brosur / Event,Sidoarjo,13,16000,208000,3.9
+2026-02-02,Peneliti/Akademisi,Instagram,Surabaya,13,17000,221000,4.0
+2026-02-04,Wisatawan Lokal,Website Resmi,Sidoarjo,3,12000,36000,4.3
+2026-02-05,Wisatawan Lokal,Website Resmi,Mojokerto,4,11000,44000,4.4
+2026-02-06,Peneliti/Akademisi,Walk-in / Langsung,Mojokerto,14,17000,238000,4.7
+2026-02-07,Rombongan Edukasi/Sekolah,Travel Agent,Sidoarjo,24,12000,288000,4.0
+2026-02-08,Wisatawan Lokal,Walk-in / Langsung,Surabaya,4,11000,44000,4.0
+2026-02-16,Rombongan Edukasi/Sekolah,Travel Agent,Jakarta,48,12000,576000,5.0
+2026-02-17,Wisatawan Lokal,TikTok,Surabaya,7,10000,70000,3.7
+2026-02-19,Wisatawan Lokal,TikTok,Malang,12,13000,156000,4.1
+2026-02-21,Wisatawan Mancanegara,Travel Agent,Mancanegara,10,23000,230000,3.9
+2026-02-22,Peneliti/Akademisi,Instagram,Yogyakarta,8,12000,96000,4.5
+2026-02-22,Wisatawan Lokal,Walk-in / Langsung,Malang,2,10000,20000,3.4
+2026-02-24,Wisatawan Lokal,Instagram,Malang,10,12000,120000,4.1
+2026-02-25,Wisatawan Lokal,TikTok,Malang,9,12000,108000,4.7
+2026-02-25,Wisatawan Lokal,Instagram,Mojokerto,9,11000,99000,3.8
+2026-02-28,Wisatawan Mancanegara,Website Resmi,Mancanegara,4,22000,88000,5.0
+2026-03-02,Wisatawan Lokal,Instagram,Surabaya,7,12000,84000,4.8
+2026-03-02,Wisatawan Mancanegara,Instagram,Mancanegara,7,23000,161000,3.4
+2026-03-03,Wisatawan Mancanegara,Website Resmi,Mancanegara,2,22000,44000,4.4
+2026-03-03,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,42,10000,420000,3.6
+2026-03-04,Rombongan Edukasi/Sekolah,Website Resmi,Surabaya,44,12000,528000,5.0
+2026-03-08,Wisatawan Mancanegara,Instagram,Mancanegara,6,20000,120000,4.9
+2026-03-09,Wisatawan Lokal,Instagram,Surabaya,6,12000,72000,3.9
+2026-03-09,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,4,11000,44000,3.7
+2026-03-10,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,8,12000,96000,3.9
+2026-03-12,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,27,12000,324000,4.2
+2026-03-12,Wisatawan Lokal,Walk-in / Langsung,Surabaya,10,15000,150000,3.8
+2026-03-13,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,37,10000,370000,4.6
+2026-03-13,Rombongan Edukasi/Sekolah,Instagram,Mojokerto,43,12000,516000,2.9
+2026-03-13,Wisatawan Lokal,Travel Agent,Sidoarjo,2,12000,24000,3.7
+2026-03-14,Rombongan Edukasi/Sekolah,Brosur / Event,Sidoarjo,31,12000,372000,3.5
+2026-03-15,Wisatawan Mancanegara,Travel Agent,Mancanegara,3,24000,72000,3.7
+2026-03-17,Peneliti/Akademisi,Website Resmi,Malang,2,12000,24000,4.4
+2026-03-19,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,39,12000,468000,4.9
+2026-03-19,Wisatawan Mancanegara,Travel Agent,Mancanegara,2,25000,50000,5.0
+2026-03-20,Wisatawan Lokal,Instagram,Jakarta,11,12000,132000,3.6
+2026-03-21,Wisatawan Lokal,Website Resmi,Mojokerto,9,10000,90000,5.0
+2026-03-22,Wisatawan Lokal,Instagram,Malang,11,14000,154000,4.8
+2026-03-22,Wisatawan Lokal,Instagram,Mojokerto,11,10000,110000,3.9
+2026-03-26,Wisatawan Lokal,Website Resmi,Surabaya,9,13000,117000,2.5
+2026-03-26,Wisatawan Lokal,Instagram,Mojokerto,5,12000,60000,3.3
+2026-03-27,Wisatawan Lokal,Travel Agent,Yogyakarta,2,15000,30000,4.4
+2026-03-27,Wisatawan Mancanegara,Instagram,Mancanegara,7,23000,161000,5.0
+2026-03-27,Rombongan Edukasi/Sekolah,Website Resmi,Mojokerto,20,11000,220000,4.6
+2026-03-28,Wisatawan Lokal,Instagram,Surabaya,5,12000,60000,4.0
+2026-03-28,Peneliti/Akademisi,Travel Agent,Surabaya,5,18000,90000,3.4
+2026-03-31,Wisatawan Lokal,Brosur / Event,Surabaya,6,12000,72000,3.5
+2026-03-31,Wisatawan Lokal,TikTok,Jakarta,7,12000,84000,3.6
+2026-03-31,Wisatawan Mancanegara,Travel Agent,Mancanegara,4,22000,88000,5.0
+2026-04-01,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Surabaya,42,10000,420000,4.0
+2026-04-02,Rombongan Edukasi/Sekolah,Website Resmi,Malang,44,10000,440000,5.0
+2026-04-03,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,36,12000,432000,4.7
+2026-04-03,Wisatawan Lokal,Instagram,Surabaya,3,14000,42000,4.2
+2026-04-11,Rombongan Edukasi/Sekolah,Brosur / Event,Malang,50,11000,550000,4.0
+2026-04-14,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,40,12000,480000,3.2
+2026-04-16,Rombongan Edukasi/Sekolah,Travel Agent,Malang,42,12000,504000,4.0
+2026-04-18,Wisatawan Mancanegara,Travel Agent,Mancanegara,3,20000,60000,4.6
+2026-04-19,Wisatawan Lokal,Walk-in / Langsung,Surabaya,7,11000,77000,4.5
+2026-04-20,Peneliti/Akademisi,Website Resmi,Yogyakarta,13,17000,221000,3.6
+2026-04-20,Wisatawan Lokal,Walk-in / Langsung,Surabaya,10,10000,100000,3.7
+2026-04-21,Peneliti/Akademisi,Website Resmi,Surabaya,12,13000,156000,4.5
+2026-04-21,Wisatawan Lokal,TikTok,Mojokerto,7,15000,105000,4.1
+2026-04-23,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,33,10000,330000,4.6
+2026-04-23,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,39,12000,468000,3.6
+2026-04-24,Rombongan Edukasi/Sekolah,Travel Agent,Malang,40,11000,440000,4.3
+2026-04-25,Wisatawan Mancanegara,Travel Agent,Mancanegara,7,22000,154000,5.0
+2026-04-26,Peneliti/Akademisi,Brosur / Event,Jakarta,5,18000,90000,5.0
+2026-04-26,Rombongan Edukasi/Sekolah,Brosur / Event,Surabaya,27,10000,270000,4.4
+2026-04-26,Wisatawan Lokal,Brosur / Event,Surabaya,3,12000,36000,4.5
+2026-04-27,Wisatawan Lokal,Brosur / Event,Yogyakarta,3,10000,30000,4.3
+2026-04-29,Wisatawan Lokal,TikTok,Malang,4,10000,40000,3.7
+2026-04-29,Wisatawan Lokal,Walk-in / Langsung,Surabaya,10,15000,150000,3.6
+2026-04-30,Wisatawan Lokal,Instagram,Surabaya,6,12000,72000,3.7
+2026-05-01,Wisatawan Lokal,TikTok,Malang,8,12000,96000,4.8
+2026-05-03,Rombongan Edukasi/Sekolah,Brosur / Event,Sidoarjo,32,12000,384000,4.0
+2026-05-03,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,47,11000,517000,2.6
+2026-05-09,Peneliti/Akademisi,Website Resmi,Malang,2,12000,24000,3.4
+2026-05-09,Peneliti/Akademisi,Brosur / Event,Sidoarjo,7,13000,91000,4.1
+2026-05-10,Wisatawan Lokal,Brosur / Event,Yogyakarta,12,15000,180000,5.0
+2026-05-11,Wisatawan Lokal,Walk-in / Langsung,Surabaya,2,14000,28000,4.0
+2026-05-13,Peneliti/Akademisi,Website Resmi,Malang,12,18000,216000,3.3
+2026-05-15,Wisatawan Mancanegara,Website Resmi,Mancanegara,6,25000,150000,4.5
+2026-05-19,Rombongan Edukasi/Sekolah,Brosur / Event,Surabaya,32,12000,384000,5.0
+2026-05-20,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,11,10000,110000,3.9
+2026-05-20,Wisatawan Mancanegara,Instagram,Mancanegara,3,21000,63000,4.5
+2026-05-22,Wisatawan Lokal,Travel Agent,Mojokerto,12,11000,132000,4.5
+2026-05-23,Wisatawan Lokal,Instagram,Yogyakarta,4,11000,44000,3.8
+2026-05-23,Peneliti/Akademisi,Travel Agent,Surabaya,13,17000,221000,4.7
+2026-05-23,Wisatawan Lokal,Walk-in / Langsung,Yogyakarta,5,12000,60000,4.4
+2026-05-23,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,38,12000,456000,4.0
+2026-05-24,Wisatawan Mancanegara,Travel Agent,Mancanegara,7,22000,154000,4.7
+2026-05-24,Peneliti/Akademisi,Instagram,Mojokerto,2,13000,26000,3.9
+2026-05-24,Wisatawan Lokal,Instagram,Mojokerto,10,12000,120000,5.0
+2026-05-28,Wisatawan Lokal,Website Resmi,Jakarta,11,13000,143000,4.1
+2026-05-30,Wisatawan Lokal,Instagram,Yogyakarta,7,15000,105000,5.0
+2026-05-30,Rombongan Edukasi/Sekolah,Travel Agent,Jakarta,39,11000,429000,3.8
+2026-05-31,Wisatawan Lokal,Walk-in / Langsung,Malang,9,12000,108000,4.2
+2026-05-31,Wisatawan Lokal,Instagram,Mojokerto,11,14000,154000,4.0
+2026-05-31,Rombongan Edukasi/Sekolah,Travel Agent,Malang,49,12000,588000,4.6
+2026-06-01,Wisatawan Lokal,Instagram,Mojokerto,3,12000,36000,5.0
+2026-06-02,Wisatawan Mancanegara,Website Resmi,Mancanegara,3,24000,72000,4.2
+2026-06-04,Rombongan Edukasi/Sekolah,Instagram,Mojokerto,49,12000,588000,4.8
+2026-06-04,Peneliti/Akademisi,Brosur / Event,Malang,3,18000,54000,3.1
+2026-06-06,Wisatawan Lokal,Brosur / Event,Mojokerto,3,11000,33000,3.8
+2026-06-06,Wisatawan Lokal,TikTok,Mojokerto,3,12000,36000,4.7
+2026-06-07,Wisatawan Lokal,TikTok,Mojokerto,12,11000,132000,4.1
+2026-06-09,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,20,12000,240000,3.9
+2026-06-10,Wisatawan Lokal,Instagram,Malang,2,10000,20000,4.5
+2026-06-10,Wisatawan Lokal,Instagram,Surabaya,11,15000,165000,4.3
+2026-06-11,Wisatawan Lokal,Brosur / Event,Sidoarjo,12,11000,132000,4.2
+2026-06-11,Rombongan Edukasi/Sekolah,Website Resmi,Yogyakarta,30,10000,300000,3.9
+2026-06-12,Wisatawan Lokal,Brosur / Event,Surabaya,9,14000,126000,4.6
+2026-06-12,Wisatawan Lokal,TikTok,Jakarta,5,11000,55000,5.0
+2026-06-13,Wisatawan Mancanegara,Instagram,Mancanegara,10,24000,240000,5.0
+2026-06-13,Rombongan Edukasi/Sekolah,Travel Agent,Yogyakarta,36,10000,360000,4.5
+2026-06-14,Wisatawan Lokal,Instagram,Surabaya,4,12000,48000,4.8
+2026-06-14,Wisatawan Lokal,Brosur / Event,Malang,11,11000,121000,3.9
+2026-06-14,Rombongan Edukasi/Sekolah,Website Resmi,Jakarta,36,11000,396000,4.4
+2026-06-14,Wisatawan Lokal,Instagram,Jakarta,10,10000,100000,3.8
+2026-06-14,Rombongan Edukasi/Sekolah,Brosur / Event,Sidoarjo,47,12000,564000,3.7
+2026-06-15,Rombongan Edukasi/Sekolah,Brosur / Event,Mojokerto,27,12000,324000,3.7
+2026-06-17,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,3,14000,42000,5.0
+2026-06-18,Rombongan Edukasi/Sekolah,Website Resmi,Malang,28,12000,336000,4.1
+2026-06-18,Wisatawan Lokal,Website Resmi,Jakarta,12,14000,168000,4.6
+2026-06-19,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Sidoarjo,29,10000,290000,4.7
+2026-06-20,Wisatawan Lokal,Instagram,Malang,3,11000,33000,5.0
+2026-06-20,Rombongan Edukasi/Sekolah,Instagram,Mojokerto,49,10000,490000,4.2
+2026-06-21,Wisatawan Lokal,Instagram,Malang,11,15000,165000,4.9
+2026-06-22,Wisatawan Lokal,Brosur / Event,Surabaya,5,13000,65000,5.0
+2026-06-24,Wisatawan Mancanegara,Instagram,Mancanegara,7,25000,175000,5.0
+2026-06-24,Rombongan Edukasi/Sekolah,Travel Agent,Malang,49,11000,539000,2.5
+2026-06-25,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,25,11000,275000,3.1
+2026-06-25,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,46,11000,506000,4.1
+2026-06-26,Wisatawan Lokal,Travel Agent,Sidoarjo,10,13000,130000,5.0
+2026-06-26,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,8,12000,96000,4.0
+2026-06-28,Wisatawan Mancanegara,Travel Agent,Mancanegara,5,21000,105000,4.9
+2026-06-29,Wisatawan Lokal,Instagram,Surabaya,5,11000,55000,4.0
+2026-06-29,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Sidoarjo,38,11000,418000,2.9
+2026-06-29,Wisatawan Lokal,Walk-in / Langsung,Malang,10,13000,130000,3.8
+2026-07-02,Peneliti/Akademisi,Brosur / Event,Sidoarjo,11,17000,187000,5.0
+2026-07-02,Wisatawan Lokal,Walk-in / Langsung,Yogyakarta,2,11000,22000,5.0
+2026-07-04,Wisatawan Lokal,Walk-in / Langsung,Yogyakarta,2,10000,20000,3.7
+2026-07-04,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,40,10000,400000,4.5
+2026-07-04,Wisatawan Lokal,Brosur / Event,Surabaya,9,14000,126000,5.0
+2026-07-05,Wisatawan Lokal,Walk-in / Langsung,Jakarta,6,11000,66000,4.7
+2026-07-05,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Malang,28,12000,336000,4.0
+2026-07-05,Wisatawan Mancanegara,Travel Agent,Mancanegara,4,20000,80000,4.1
+2026-07-07,Wisatawan Lokal,TikTok,Yogyakarta,8,10000,80000,3.5
+2026-07-08,Peneliti/Akademisi,Travel Agent,Jakarta,2,18000,36000,4.5
+2026-07-08,Rombongan Edukasi/Sekolah,Travel Agent,Malang,43,11000,473000,4.0
+2026-07-10,Wisatawan Mancanegara,Travel Agent,Mancanegara,10,20000,200000,4.0
+2026-07-11,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,39,12000,468000,4.1
+2026-07-11,Rombongan Edukasi/Sekolah,Travel Agent,Jakarta,39,12000,468000,4.2
+2026-07-11,Wisatawan Lokal,TikTok,Jakarta,4,12000,48000,4.6
+2026-07-11,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,10,11000,110000,4.4
+2026-07-11,Wisatawan Lokal,Walk-in / Langsung,Malang,10,13000,130000,4.6
+2026-07-12,Wisatawan Lokal,TikTok,Surabaya,10,11000,110000,4.1
+2026-07-12,Wisatawan Lokal,TikTok,Yogyakarta,11,15000,165000,3.6
+2026-07-13,Wisatawan Lokal,Walk-in / Langsung,Yogyakarta,12,11000,132000,4.6
+2026-07-14,Wisatawan Lokal,TikTok,Mojokerto,3,13000,39000,4.3
+2026-07-16,Wisatawan Lokal,Instagram,Sidoarjo,8,10000,80000,4.3
+2026-07-18,Wisatawan Lokal,TikTok,Malang,2,13000,26000,4.3
+2026-07-19,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Mojokerto,26,12000,312000,3.9
+2026-07-20,Wisatawan Lokal,TikTok,Sidoarjo,3,14000,42000,2.9
+2026-07-20,Wisatawan Lokal,Instagram,Jakarta,3,14000,42000,4.6
+2026-07-21,Rombongan Edukasi/Sekolah,Brosur / Event,Jakarta,25,12000,300000,4.3
+2026-07-24,Wisatawan Lokal,TikTok,Mojokerto,10,13000,130000,4.2
+2026-07-26,Rombongan Edukasi/Sekolah,Travel Agent,Malang,31,12000,372000,4.0
+2026-07-26,Rombongan Edukasi/Sekolah,Travel Agent,Malang,42,11000,462000,3.9
+2026-07-26,Wisatawan Lokal,Instagram,Mojokerto,3,10000,30000,4.2
+2026-07-30,Wisatawan Mancanegara,Travel Agent,Mancanegara,5,20000,100000,5.0
+2026-07-30,Peneliti/Akademisi,Travel Agent,Mojokerto,15,14000,210000,4.6
+2026-08-01,Wisatawan Lokal,Website Resmi,Surabaya,9,15000,135000,4.0
+2026-08-01,Wisatawan Lokal,TikTok,Malang,9,11000,99000,5.0
+2026-08-01,Wisatawan Lokal,Brosur / Event,Mojokerto,11,15000,165000,4.3
+2026-08-02,Peneliti/Akademisi,Brosur / Event,Mojokerto,7,13000,91000,5.0
+2026-08-02,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Yogyakarta,23,12000,276000,2.8
+2026-08-03,Wisatawan Mancanegara,Walk-in / Langsung,Mancanegara,8,20000,160000,4.1
+2026-08-03,Wisatawan Lokal,Walk-in / Langsung,Surabaya,11,11000,121000,4.7
+2026-08-04,Rombongan Edukasi/Sekolah,Travel Agent,Sidoarjo,50,11000,550000,5.0
+2026-08-07,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,28,12000,336000,3.6
+2026-08-08,Wisatawan Mancanegara,Travel Agent,Mancanegara,5,22000,110000,4.4
+2026-08-09,Rombongan Edukasi/Sekolah,Brosur / Event,Surabaya,49,11000,539000,4.7
+2026-08-12,Wisatawan Lokal,TikTok,Malang,11,10000,110000,3.5
+2026-08-15,Wisatawan Lokal,Instagram,Surabaya,7,10000,70000,3.3
+2026-08-15,Rombongan Edukasi/Sekolah,Travel Agent,Malang,37,11000,407000,3.2
+2026-08-16,Rombongan Edukasi/Sekolah,Travel Agent,Malang,38,12000,456000,4.3
+2026-08-16,Wisatawan Mancanegara,Instagram,Mancanegara,7,21000,147000,4.7
+2026-08-16,Rombongan Edukasi/Sekolah,Brosur / Event,Sidoarjo,43,11000,473000,4.4
+2026-08-16,Wisatawan Mancanegara,Travel Agent,Mancanegara,3,24000,72000,5.0
+2026-08-18,Wisatawan Lokal,Walk-in / Langsung,Yogyakarta,2,13000,26000,4.3
+2026-08-21,Wisatawan Mancanegara,Website Resmi,Mancanegara,5,22000,110000,4.6
+2026-08-22,Rombongan Edukasi/Sekolah,Walk-in / Langsung,Jakarta,34,11000,374000,4.1
+2026-08-22,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,23,12000,276000,4.4
+2026-08-22,Rombongan Edukasi/Sekolah,Travel Agent,Sidoarjo,40,11000,440000,4.7
+2026-08-23,Rombongan Edukasi/Sekolah,Travel Agent,Malang,20,10000,200000,4.2
+2026-08-25,Wisatawan Lokal,Instagram,Yogyakarta,7,10000,70000,5.0
+2026-08-30,Wisatawan Lokal,Website Resmi,Malang,5,10000,50000,4.4
+2026-09-01,Wisatawan Lokal,Instagram,Malang,10,10000,100000,4.6
+2026-09-04,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,10,13000,130000,3.9
+2026-09-06,Wisatawan Lokal,TikTok,Surabaya,12,15000,180000,3.4
+2026-09-12,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,29,12000,348000,4.4
+2026-09-12,Wisatawan Mancanegara,Website Resmi,Mancanegara,3,20000,60000,4.3
+2026-09-16,Rombongan Edukasi/Sekolah,Brosur / Event,Surabaya,47,10000,470000,4.4
+2026-09-17,Wisatawan Mancanegara,Website Resmi,Mancanegara,2,25000,50000,3.9
+2026-09-19,Wisatawan Lokal,Walk-in / Langsung,Surabaya,3,12000,36000,5.0
+2026-09-19,Peneliti/Akademisi,Instagram,Yogyakarta,13,17000,221000,4.8
+2026-09-21,Wisatawan Lokal,Travel Agent,Surabaya,6,11000,66000,4.2
+2026-09-26,Wisatawan Lokal,Brosur / Event,Jakarta,5,11000,55000,3.7
+2026-09-26,Rombongan Edukasi/Sekolah,Travel Agent,Malang,37,12000,444000,3.9
+2026-09-27,Peneliti/Akademisi,Instagram,Malang,13,12000,156000,5.0
+2026-09-27,Wisatawan Lokal,TikTok,Yogyakarta,4,12000,48000,4.1
+2026-09-28,Wisatawan Lokal,TikTok,Sidoarjo,7,14000,98000,4.6
+2026-09-30,Wisatawan Mancanegara,Website Resmi,Mancanegara,7,22000,154000,4.8
+2026-10-01,Rombongan Edukasi/Sekolah,Brosur / Event,Surabaya,30,11000,330000,4.1
+2026-10-02,Rombongan Edukasi/Sekolah,Instagram,Mojokerto,37,10000,370000,4.6
+2026-10-02,Wisatawan Mancanegara,Travel Agent,Mancanegara,4,21000,84000,4.6
+2026-10-02,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,49,10000,490000,3.8
+2026-10-03,Rombongan Edukasi/Sekolah,Travel Agent,Malang,35,10000,350000,4.6
+2026-10-04,Wisatawan Lokal,Travel Agent,Mojokerto,4,15000,60000,4.0
+2026-10-06,Wisatawan Lokal,Instagram,Mojokerto,5,12000,60000,3.7
+2026-10-09,Wisatawan Lokal,Travel Agent,Surabaya,8,11000,88000,4.4
+2026-10-09,Wisatawan Lokal,TikTok,Surabaya,3,15000,45000,5.0
+2026-10-09,Wisatawan Lokal,Brosur / Event,Sidoarjo,3,14000,42000,3.1
+2026-10-11,Wisatawan Lokal,Instagram,Sidoarjo,11,10000,110000,3.5
+2026-10-11,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,20,10000,200000,4.3
+2026-10-12,Wisatawan Mancanegara,Website Resmi,Mancanegara,6,21000,126000,4.7
+2026-10-13,Wisatawan Mancanegara,Website Resmi,Mancanegara,3,25000,75000,3.7
+2026-10-14,Wisatawan Lokal,Walk-in / Langsung,Sidoarjo,12,10000,120000,3.7
+2026-10-14,Wisatawan Lokal,Walk-in / Langsung,Mojokerto,7,15000,105000,3.9
+2026-10-14,Rombongan Edukasi/Sekolah,Travel Agent,Jakarta,34,12000,408000,4.5
+2026-10-20,Wisatawan Lokal,Instagram,Jakarta,8,11000,88000,3.4
+2026-10-21,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,47,12000,564000,4.7
+2026-10-22,Wisatawan Mancanegara,Instagram,Mancanegara,7,24000,168000,4.7
+2026-10-24,Peneliti/Akademisi,Brosur / Event,Surabaya,11,16000,176000,3.1
+2026-10-25,Wisatawan Lokal,Brosur / Event,Yogyakarta,2,10000,20000,4.2
+2026-10-25,Rombongan Edukasi/Sekolah,Travel Agent,Yogyakarta,36,11000,396000,3.5
+2026-10-25,Rombongan Edukasi/Sekolah,Travel Agent,Surabaya,50,10000,500000,4.8
+2026-10-30,Rombongan Edukasi/Sekolah,Travel Agent,Sidoarjo,44,12000,528000,4.6
+2026-10-31,Peneliti/Akademisi,Website Resmi,Mojokerto,13,14000,182000,3.9
+2026-10-31,Wisatawan Lokal,TikTok,Malang,3,12000,36000,5.0
+2026-11-01,Wisatawan Lokal,Walk-in / Langsung,Surabaya,2,14000,28000,4.4
+2026-11-01,Wisatawan Lokal,TikTok,Mojokerto,5,11000,55000,4.7
+2026-11-02,Wisatawan Lokal,Instagram,Mojokerto,10,14000,140000,4.5
+2026-11-07,Wisatawan Lokal,Walk-in / Langsung,Jakarta,4,15000,60000,4.7
+2026-11-07,Wisatawan Lokal,TikTok,Yogyakarta,5,10000,50000,3.5
+2026-11-08,Wisatawan Lokal,TikTok,Mojokerto,6,14000,84000,4.4
+2026-11-09,Wisatawan Lokal,Instagram,Yogyakarta,12,15000,180000,4.3
+2026-11-11,Rombongan Edukasi/Sekolah,Website Resmi,Yogyakarta,46,10000,460000,3.1
+2026-11-12,Wisatawan Lokal,Walk-in / Langsung,Malang,7,14000,98000,4.2
+2026-11-13,Rombongan Edukasi/Sekolah,Travel Agent,Mojokerto,48,12000,576000,3.6
+2026-11-14,Wisatawan Lokal,TikTok,Mojokerto,11,14000,154000,4.6
+2026-11-15,Peneliti/Akademisi,Website Resmi,Mojokerto,5,12000,60000,4.0

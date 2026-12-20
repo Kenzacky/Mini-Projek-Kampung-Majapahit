@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Alamat aplikasi web yang dibungkus. Wajib https. Diberikan lewat -PappUrl=... atau baris appUrl di gradle.properties.
+def appUrl = (project.findProperty('appUrl') ?: 'https://GANTI-DENGAN-ALAMAT-ANDA.streamlit.app').toString().trim()
+if (!(appUrl ==~ /^https:\/\/[^\s"\\]+$/)) {
+    throw new GradleException("appUrl harus diawali https:// dan tanpa spasi atau tanda kutip. Nilai sekarang: " + appUrl)
+}
+if (appUrl.contains('GANTI-DENGAN')) {
+    throw new GradleException("Alamat aplikasi belum diisi. Jalankan: gradle assembleDebug -PappUrl=https://nama-aplikasi-anda.streamlit.app")
+}
+
+android {
+    namespace 'id.bejijong.dashboard'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'id.bejijong.dashboard'
+        minSdk 29            // Android 10 ke atas: unduhan ke folder Download tidak butuh izin penyimpanan
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        buildConfigField 'String', 'APP_URL', '"' + appUrl + '"'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
