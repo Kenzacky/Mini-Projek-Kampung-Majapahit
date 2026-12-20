@@ -45,12 +45,12 @@ jobs:
       - name: Bangun APK debug
         env:
           APP_URL: ${{ inputs.app_url }}
-        run: gradle --no-daemon -p android assembleDebug "-PappUrl=$APP_URL"
+        run: gradle --no-daemon -p bejijong-dashboard/android assembleDebug "-PappUrl=$APP_URL"
 
       - name: Unggah APK
         uses: actions/upload-artifact@v4
         with:
           name: bejijong-dashboard-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: bejijong-dashboard/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
